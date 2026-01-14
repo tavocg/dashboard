@@ -1,0 +1,10 @@
+/* src/index.css */
+@import "tailwindcss";
+
+button {
+  @apply
+  border
+  py-0.5
+  px-4
+  rounded-md
+}
